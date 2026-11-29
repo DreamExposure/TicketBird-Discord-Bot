@@ -1,6 +1,8 @@
 import com.squareup.kotlinpoet.FileSpec
 import com.squareup.kotlinpoet.PropertySpec
 import com.squareup.kotlinpoet.TypeSpec
+import jdk.internal.org.commonmark.internal.Bracket.image
+import jdk.jfr.internal.JVM.exclude
 import org.gradle.api.tasks.wrapper.Wrapper.DistributionType.ALL
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
@@ -26,7 +28,7 @@ buildscript {
 }
 
 val ticketBirdVersion = "2.1.2"
-val gradleWrapperVersion = "9.8.0"
+val gradleWrapperVersion = "9.9.3"
 val javaVersion = "25"
 val d4jVersion = "3.3.3"
 val d4jStoresVersion = "3.2.3"
