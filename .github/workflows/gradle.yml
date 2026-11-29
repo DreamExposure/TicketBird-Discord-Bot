@@ -26,7 +26,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           java-version: 25
-          distribution: 'adopt'
+          distribution: 'temurin'
 
       - name: Validate gradle
         uses: gradle/actions/wrapper-validation@v6
@@ -58,7 +58,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           java-version: 25
-          distribution: 'adopt'
+          distribution: 'temurin'
 
       - name: Change wrapper permissions
         run: chmod +x ./gradlew
