@@ -27,7 +27,7 @@ buildscript {
 
 val ticketBirdVersion = "2.1.2"
 val gradleWrapperVersion = "9.8.0"
-val javaVersion = "21"
+val javaVersion = "25"
 val d4jVersion = "3.3.3"
 val d4jStoresVersion = "3.2.3"
 val logbackContribVersion = "0.1.5"
@@ -133,7 +133,7 @@ jib {
         tags = mutableSetOf("latest", buildVersion)
     }
 
-    from.image = "eclipse-temurin:21-jdk-alpine@sha256:2f2f553ce09d25e2d2f0f521ab94cd73f70c9b21327a29149c23a2b63b8e29a0"
+    from.image = "eclipse-temurin:25-jdk-alpine@sha256:22edbb1021420ae6e248519d1af07577742314d67d4c60fcbb2e285b7e47fa78"
 }
 
 gitProperties {
