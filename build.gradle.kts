@@ -1,24 +1,22 @@
 import com.squareup.kotlinpoet.FileSpec
 import com.squareup.kotlinpoet.PropertySpec
 import com.squareup.kotlinpoet.TypeSpec
-import jdk.internal.org.commonmark.internal.Bracket.image
-import jdk.jfr.internal.JVM.exclude
 import org.gradle.api.tasks.wrapper.Wrapper.DistributionType.ALL
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
     // Kotlin
-    kotlin("jvm") version "2.4.20"
+    kotlin("jvm") version "2.4.21"
 
     // Spring
-    kotlin("plugin.spring") version "2.4.20"
-    id("org.springframework.boot") version "4.1.1"
+    kotlin("plugin.spring") version "2.4.21"
+    id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
 
     // Tooling
     id("com.gorylenko.gradle-git-properties") version "4.0.1"
-    id("com.google.cloud.tools.jib") version "3.5.2"
+    id("com.google.cloud.tools.jib") version "3.5.4"
 }
 
 buildscript {
@@ -30,7 +28,7 @@ buildscript {
 val ticketBirdVersion = "2.1.2"
 val gradleWrapperVersion = "9.9.3"
 val javaVersion = "25"
-val d4jVersion = "3.3.3"
+val d4jVersion = "3.3.4"
 val d4jStoresVersion = "3.2.3"
 val logbackContribVersion = "0.1.5"
 val discordWebhooksVersion = "0.8.4"
